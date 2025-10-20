@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 3 Praktikum Proweb</title>
+    <link rel="stylesheet" href="style.css"> </head>
+<body>
+
+    <div class="container">
+        <h1>Tugas 3 Praktikum Proweb</h1>
+        
+        <div class="controls">
+            <button id="modeToggle">Mode Malam</button>
+            <button id="addCardButton">Tambah Card</button>
+            <button id="showFormButton">Tampilkan Form</button>
+            <button id="searchButton">Cari KOM Mahasiswa</button>
+        </div>
+
+        <div id="cardContainer" class="card-grid">
+            </div>
+    </div>
+
+    <div id="dataFormModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <span class="close-button" id="closeFormModal">&times;</span>
+            <h2>Form Data</h2>
+            <form id="myForm">
+                <div class="form-group">
+                    <label for="nama">Nama:</label>
+                    <input type="text" id="nama" name="nama">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+                <button type="submit" id="submitFormButton">Simpan</button>
+                <button type="button" id="closeFormButton">Tutup</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script> </body>
+</html>
